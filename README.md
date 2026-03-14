@@ -1,2 +1,2 @@
-# fitness-app
+# wellora-app
 Fitness app for cousera course
